@@ -1,6 +1,6 @@
 # Demo and transcript
 
-[Watch the silent local recording](assets/walkthrough.mp4) · [Successful review](assets/review.png) · [Failed lookup](assets/timeout.png)
+[Watch the silent demo (GIF)](assets/demo.gif) · [Download the original MP4](assets/walkthrough.mp4) · [Successful review](assets/review.png) · [Failed lookup](assets/timeout.png)
 
 ## Accessible transcript of the recorded walkthrough
 
@@ -21,8 +21,8 @@ Run `npm ci` and `npm start` in the repository. Open [the local app](http://127.
 | 45–54 s | Expand Original ticket and select Escalate | “Manual Review keeps the original request and explains what to verify. The trace records my local decision.” |
 | 54–60 s | Return to the mode and status | “The next measurement is a timed comparison of manual and assisted review on matched synthetic cases.” |
 
-## Add a narrated Loom or GIF
+## Add a narrated Loom or replace the GIF
 
 After recording, check the Loom viewer link while signed out. Replace only the destination of the first walkthrough link in [README.md](../README.md) with that exact share link, change its label to “Watch the narrated demo” and update this transcript for what was actually said. Keep the local MP4 as a fallback.
 
-For a small GIF, save the genuine capture at `docs/assets/demo.gif`. Replace the screenshot line in README.md with `![Offline walkthrough of T01 approval and T05 manual escalation](docs/assets/demo.gif)`. Keep the transcript and a link to the still image for readers who prefer less motion. Verify the rendered media after publishing.
+The GIF is a smaller, lower-frame-rate copy of the recorded app session. To replace it, save your new capture at `docs/assets/demo.gif`, update the duration in the README and revise the transcript to match. Keep the still image for readers who prefer less motion. Verify the rendered media while signed out.

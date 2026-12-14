@@ -4,7 +4,7 @@ A fictional Client Success team needs to decide who owns a ticket and what it ca
 
 **Synthetic benchmark pending** · 44 local tests passed · 24/24 scripted cases reached their expected final disposition · No human timing or real-model results yet.
 
-[Watch the 29-second offline walkthrough (MP4)](docs/assets/walkthrough.mp4) · [60-second recording plan and transcript](docs/demo-script.md) · [See a failed lookup](docs/assets/timeout.png)
+[Watch the 29-second offline demo (GIF)](docs/assets/demo.gif) · [Download MP4](docs/assets/walkthrough.mp4) · [60-second recording plan and transcript](docs/demo-script.md) · [See a failed lookup](docs/assets/timeout.png)
 
 ![T01 in offline fixture mode. An unpublished posting and a settled charge support a Job Posting Support draft that still awaits review.](docs/assets/review.png)
 

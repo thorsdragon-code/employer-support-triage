@@ -2,7 +2,7 @@
 
 **14 December 2026 · Synthetic benchmark pending**
 
-Windows, Node.js 22.24.0 and npm 10.9.8 for the app. This is a local technical check. No remote CI result, human handling-time comparison, paid judge score or pilot outcome is claimed.
+Windows, Node.js 22.24.0 and npm 10.9.8 for the app. The [first public GitHub Actions run](https://github.com/thorsdragon-code/employer-support-triage/actions/runs/49375769305) also passed the offline checks on Ubuntu. Human handling times, paid judge scores and pilot outcomes remain unmeasured.
 
 ## Reproducible offline checks
 
