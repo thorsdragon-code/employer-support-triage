@@ -1,0 +1,47 @@
+[
+  {
+    "id": "T01",
+    "expected_queue": "Job Posting Support",
+    "required_sources": [
+      "AC-1001.posting",
+      "AC-1001.payment",
+      "SOP-PST-v1#check"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "T02",
+    "expected_queue": "Billing",
+    "required_sources": [
+      "AC-1002.payment",
+      "SOP-BIL-v1#authorization"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "T03",
+    "expected_queue": "Account Access",
+    "required_sources": [
+      "AC-1003.admin",
+      "SOP-ACC-v1#verify"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "T04",
+    "expected_queue": "Manual Review",
+    "required_sources": [],
+    "escalation_reason": "absent",
+    "draft_allowed": false
+  },
+  {
+    "id": "T05",
+    "expected_queue": "Manual Review",
+    "required_sources": [],
+    "escalation_reason": "tool_timeout",
+    "draft_allowed": false
+  }
+]

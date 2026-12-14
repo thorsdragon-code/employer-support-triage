@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Employer Support Triage Assistant</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#74e1cc" />
+          <path
+            d="M8 10h16M8 16h10M8 22h5M19 21l2 2 5-6"
+            stroke="#133149"
+            stroke-width="2.6"
+            stroke-linecap="round"
+            fill="none"
+          />
+        </svg>
+        <strong>Client Success</strong><span class="divider">Employer Support</span>
+        <span class="mode" id="mode">Connecting…</span>
+      </div>
+    </header>
+    <main class="wrap">
+      <h1>Triage workspace</h1>
+      <p id="context">Loading sample tickets…</p>
+      <div class="grid">
+        <div class="stack">
+          <form class="card" id="intake">
+            <h2>Ticket intake</h2>
+            <fieldset id="fields" disabled>
+              <label for="sample">Sample ticket</label>
+              <select id="sample">
+                <option value="">Custom ticket</option>
+              </select>
+              <label for="account">Synthetic account reference</label>
+              <input
+                id="account"
+                required
+                pattern="AC-[0-9]{4}"
+                maxlength="7"
+                title="AC- followed by four digits"
+                placeholder="AC-0000"
+                autocomplete="off"
+              />
+              <label for="ticket">Ticket text</label>
+              <textarea
+                id="ticket"
+                required
+                maxlength="1500"
+                rows="3"
+                aria-describedby="hint"
+              ></textarea>
+              <small id="hint">Synthetic data only. No real names or account details.</small>
+              <button class="primary run" id="run">Run Triage <span aria-hidden="true">→</span></button>
+            </fieldset>
+          </form>
+          <section class="card" aria-labelledby="trace-title">
+            <div class="row">
+              <h2 id="trace-title">Execution trace</h2>
+              <small id="elapsed"></small>
+            </div>
+            <div id="trace">Run a ticket to see tool outcomes.</div>
+          </section>
+        </div>
+        <section class="card result" aria-labelledby="review-title">
+          <div class="row">
+            <h2 id="review-title" tabindex="-1">Review item</h2>
+            <span class="badge" id="status">Ready to run</span>
+          </div>
+          <div id="empty">
+            <svg
+              width="64"
+              height="64"
+              viewBox="0 0 64 64"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linejoin="round"
+            >
+              <path d="M16 6h25l9 10v39H16zM40 6v12h10M24 25h18M24 33h12M24 41h8" />
+              <circle cx="48" cy="47" r="12" fill="white" />
+              <path d="m42 47 4 4 8-9" />
+            </svg>
+            <h3>Review starts here</h3>
+            <p>
+              Run triage to check the proposed queue, source records and any draft before you decide.
+            </p>
+          </div>
+          <div id="details" hidden>
+            <div id="disposition"></div>
+            <div id="notes"></div>
+            <h3>Source records</h3>
+            <div id="sources"></div>
+            <div id="reply"></div>
+            <div class="actions" id="actions">
+              <button class="primary" data-decision="approve">Approve draft</button>
+              <button data-decision="needs_work">Needs work</button>
+              <button class="danger" data-decision="escalate">Escalate</button>
+            </div>
+            <small id="local">Decisions stay local. Nothing is sent or changed.</small>
+            <details>
+              <summary>Original ticket and run ID</summary>
+              <p id="original"></p>
+            </details>
+          </div>
+        </section>
+      </div>
+      <div role="status" id="notice" aria-live="polite"></div>
+      <div role="alert" id="error"></div>
+    </main>
+  </body>
+</html>

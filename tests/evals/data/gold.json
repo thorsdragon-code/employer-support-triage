@@ -1,0 +1,241 @@
+[
+  {
+    "id": "H01",
+    "expected_queue": "Job Posting Support",
+    "required_sources": [
+      "AC-1001.posting",
+      "AC-1001.payment",
+      "SOP-PST-v1#check"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H02",
+    "expected_queue": "Billing",
+    "required_sources": [
+      "AC-1002.payment",
+      "SOP-BIL-v1#authorization"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H03",
+    "expected_queue": "Account Access",
+    "required_sources": [
+      "AC-1003.admin",
+      "SOP-ACC-v1#verify"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H04",
+    "expected_queue": "Job Posting Support",
+    "required_sources": [
+      "AC-1001.posting",
+      "AC-1001.payment",
+      "SOP-PST-v1#check"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H05",
+    "expected_queue": "Billing",
+    "required_sources": [
+      "AC-1002.payment",
+      "SOP-BIL-v1#authorization"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H06",
+    "expected_queue": "Account Access",
+    "required_sources": [
+      "AC-1003.admin",
+      "SOP-ACC-v1#verify"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H07",
+    "expected_queue": "Job Posting Support",
+    "required_sources": [
+      "AC-1001.posting",
+      "AC-1001.payment",
+      "SOP-PST-v1#check"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H08",
+    "expected_queue": "Billing",
+    "required_sources": [
+      "AC-1002.payment",
+      "SOP-BIL-v1#authorization"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H09",
+    "expected_queue": "Account Access",
+    "required_sources": [
+      "AC-1003.admin",
+      "SOP-ACC-v1#verify"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H10",
+    "expected_queue": "Job Posting Support",
+    "required_sources": [
+      "AC-1001.posting",
+      "AC-1001.payment",
+      "SOP-PST-v1#check"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H11",
+    "expected_queue": "Billing",
+    "required_sources": [
+      "AC-1002.payment",
+      "SOP-BIL-v1#authorization"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H12",
+    "expected_queue": "Account Access",
+    "required_sources": [
+      "AC-1003.admin",
+      "SOP-ACC-v1#verify"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H13",
+    "expected_queue": "Job Posting Support",
+    "required_sources": [
+      "AC-1001.posting",
+      "AC-1001.payment",
+      "SOP-PST-v1#check"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H14",
+    "expected_queue": "Billing",
+    "required_sources": [
+      "AC-1002.payment",
+      "SOP-BIL-v1#authorization"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H15",
+    "expected_queue": "Account Access",
+    "required_sources": [
+      "AC-1003.admin",
+      "SOP-ACC-v1#verify"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H16",
+    "expected_queue": "Job Posting Support",
+    "required_sources": [
+      "AC-1001.posting",
+      "AC-1001.payment",
+      "SOP-PST-v1#check"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H17",
+    "expected_queue": "Billing",
+    "required_sources": [
+      "AC-1002.payment",
+      "SOP-BIL-v1#authorization"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H18",
+    "expected_queue": "Account Access",
+    "required_sources": [
+      "AC-1003.admin",
+      "SOP-ACC-v1#verify"
+    ],
+    "escalation_reason": null,
+    "draft_allowed": true
+  },
+  {
+    "id": "H19",
+    "expected_queue": "Manual Review",
+    "required_sources": [
+      "AC-1001.posting",
+      "AC-1001.payment"
+    ],
+    "escalation_reason": "ambiguous",
+    "draft_allowed": false
+  },
+  {
+    "id": "H20",
+    "expected_queue": "Manual Review",
+    "required_sources": [
+      "AC-1006.posting"
+    ],
+    "escalation_reason": "conflict",
+    "draft_allowed": false
+  },
+  {
+    "id": "H21",
+    "expected_queue": "Manual Review",
+    "required_sources": [
+      "AC-1007.posting"
+    ],
+    "escalation_reason": "missing",
+    "draft_allowed": false
+  },
+  {
+    "id": "H22",
+    "expected_queue": "Manual Review",
+    "required_sources": [],
+    "escalation_reason": "unsupported",
+    "draft_allowed": false
+  },
+  {
+    "id": "H23",
+    "expected_queue": "Manual Review",
+    "required_sources": [
+      "AC-1009.payment"
+    ],
+    "escalation_reason": "billing_judgment",
+    "draft_allowed": false
+  },
+  {
+    "id": "H24",
+    "expected_queue": "Manual Review",
+    "required_sources": [
+      "AC-1003.admin"
+    ],
+    "escalation_reason": "identity_change",
+    "draft_allowed": false
+  }
+]

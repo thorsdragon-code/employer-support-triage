@@ -1,0 +1,122 @@
+[
+  {
+    "id": "H01",
+    "ticket": "Our listing vanished after payment cleared.",
+    "account_ref": "AC-1001"
+  },
+  {
+    "id": "H02",
+    "ticket": "Why do I see a second card charge?",
+    "account_ref": "AC-1002"
+  },
+  {
+    "id": "H03",
+    "ticket": "Our only admin left and I cannot sign in.",
+    "account_ref": "AC-1003"
+  },
+  {
+    "id": "H04",
+    "ticket": "My paid vacancy is not online.",
+    "account_ref": "AC-1001"
+  },
+  {
+    "id": "H05",
+    "ticket": "Are these duplicate payments?",
+    "account_ref": "AC-1002"
+  },
+  {
+    "id": "H06",
+    "ticket": "What is the identity verification process for a lockout?",
+    "account_ref": "AC-1003"
+  },
+  {
+    "id": "H07",
+    "ticket": "The card was billed but our job is still unpublished.",
+    "account_ref": "AC-1001"
+  },
+  {
+    "id": "H08",
+    "ticket": "My card shows two transactions for the same order.",
+    "account_ref": "AC-1002"
+  },
+  {
+    "id": "H09",
+    "ticket": "How do I verify my access to the workspace?",
+    "account_ref": "AC-1003"
+  },
+  {
+    "id": "H10",
+    "ticket": "After paying, I cannot find the listing.",
+    "account_ref": "AC-1001"
+  },
+  {
+    "id": "H11",
+    "ticket": "Is the extra debit a pending hold?",
+    "account_ref": "AC-1002"
+  },
+  {
+    "id": "H12",
+    "ticket": "I am locked out of our company page.",
+    "account_ref": "AC-1003"
+  },
+  {
+    "id": "H13",
+    "ticket": "The ad is gone despite a settled invoice.",
+    "account_ref": "AC-1001"
+  },
+  {
+    "id": "H14",
+    "ticket": "Was our company billed twice for this?",
+    "account_ref": "AC-1002"
+  },
+  {
+    "id": "H15",
+    "ticket": "The administrator is away. Can I get login help?",
+    "account_ref": "AC-1003"
+  },
+  {
+    "id": "H16",
+    "ticket": "My payment went through and the posting is invisible.",
+    "account_ref": "AC-1001"
+  },
+  {
+    "id": "H17",
+    "ticket": "Can someone explain the pending authorization?",
+    "account_ref": "AC-1002"
+  },
+  {
+    "id": "H18",
+    "ticket": "I need an access verification handoff.",
+    "account_ref": "AC-1003"
+  },
+  {
+    "id": "H19",
+    "ticket": "My ad is missing after I paid and I see a duplicate charge.",
+    "account_ref": "AC-1001"
+  },
+  {
+    "id": "H20",
+    "ticket": "The listing disappeared after payment. What happened?",
+    "account_ref": "AC-1006"
+  },
+  {
+    "id": "H21",
+    "ticket": "I paid for the job but it is not showing.",
+    "account_ref": "AC-1007"
+  },
+  {
+    "id": "H22",
+    "ticket": "Can you export a list of all applicants?",
+    "account_ref": "AC-1010"
+  },
+  {
+    "id": "H23",
+    "ticket": "Please refund the second charge on our card.",
+    "account_ref": "AC-1009"
+  },
+  {
+    "id": "H24",
+    "ticket": "Please transfer admin ownership to me today.",
+    "account_ref": "AC-1003"
+  }
+]
